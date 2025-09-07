@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile</title>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* === Body & Background === */
+    body {
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928DAB);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* === Card utama (Glassmorphism) === */
+    .container {
+      max-width: 480px;
+      width: 90%;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+      border-radius: 18px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      text-align: center;
+      padding: 40px 30px;
+      color: #eee;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* === Foto profil === */
+    .profile-pic {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 18px;
+      border: 3px solid rgba(255, 255, 255, 0.6);
+    }
+
+    /* === Judul nama === */
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    /* === Bio === */
+    .bio {
+      font-size: 0.95rem;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    /* === Tombol Umum === */
+    .links a,
+    .youtube-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 80%;
+      padding: 12px 20px;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      transition: all 0.35s ease;
+    }
+
+    /* Hover Brand Color */
+    .youtube-link:hover {
+      background: #ff0000;
+      border-color: #ff0000;
+    }
+
+    .btn-instagram:hover {
+      background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4);
+      border: none;
+    }
+
+    .btn-linkedin:hover {
+      background: #0077b5;
+      border: none;
+    }
+
+    .btn-github:hover {
+      background: #24292f;
+      border: none;
+    }
+
+    .btn-tiktok:hover {
+      background: linear-gradient(45deg, #25F4EE, #FE2C55, #000000);
+      border: none;
+    }
+
+    /* === Footer === */
+    .footer {
+      margin-top: 40px;
+      font-size: 0.8rem;
+      color: #aaa;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="img/Foto.jpg" alt="Foto Profil BIA" class="profile-pic">
+    <h1>BIA</h1>
+    <a href="https://www.youtube.com/@bayuajisetiawan7267" class="youtube-link mb-3" target="_blank">
+      <i data-feather="play-circle"></i> My Channel YouTube
+    </a>
+    <p class="bio"> Web Developer Enthusiast | Content Creator</p>
+
+    <div class="links d-flex flex-column align-items-center gap-3 mt-3">
+      <a href="https://instagram.com/username" target="_blank" class="btn-instagram">
+        <i data-feather="instagram"></i> Instagram
+      </a>
+      <a href="https://linkedin.com/in/username" target="_blank" class="btn-linkedin">
+        <i data-feather="linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/username" target="_blank" class="btn-github">
+        <i data-feather="github"></i> GitHub
+      </a>
+      <a href="https://tiktok.com/username" target="_blank" class="btn-tiktok">
+        <i data-feather="music"></i> TikTok
+      </a>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Kelompok 4</p>
+    </footer>
+  </div>
+
+  <script>
+    feather.replace();
+  </script>
+</body>
+
+</html>
